@@ -1,8 +1,32 @@
-![Vishnu Vardhan Reddy · Full-Stack Developer](profile-banner.svg)
+**Hey, I’m Vishnu.** I’m a web developer and Computer Science and Engineering student at Saveetha Engineering College. I build web apps with Python, Django, and JavaScript, from the user interface to the backend and database.
 
-A Web developer and Computer Science and Engineering student at Saveetha Engineering College. I build web apps with Python, Django, and JavaScript, from the user interface to the backend and database.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kurapativishnu) [![LeetCode](https://img.shields.io/badge/LeetCode-9A5800?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/kurapativishnu/) ![Visitors](https://komarev.com/ghpvc/?username=vishhnu-17&label=Visitors&color=0f766e&style=flat-square)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kurapativishnu) [![LeetCode](https://img.shields.io/badge/LeetCode-9A5800?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/kurapativishnu/)
+## Tech stack
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="34" height="34" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="34" height="34" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="34" height="34" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" title="React" width="34" height="34" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="34" height="34" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/django/23865B" alt="Django" title="Django" width="34" height="34" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="34" height="34" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/express/777777" alt="Express" title="Express" width="34" height="34" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="34" height="34" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="34" height="34" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="34" height="34" />
+</p>
 
 ## Featured projects
 
@@ -17,17 +41,3 @@ Generates clash-free timetables with a genetic algorithm. The Django backend pro
 Helps groups split expenses equally among selected participants, see who owes whom, and mark balances as settled. The app includes account authentication and a dashboard for balances across groups.
 
 **Python · Django · SQLite · JavaScript · Bootstrap**
-
-## Tech stack
-
-**Frontend**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-806000?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-146F84?style=flat-square&logo=react&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-B54123?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-6245A7?style=flat-square&logo=css&logoColor=white)
-
-**Backend**
-
-![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-155C45?style=flat-square&logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-3C7732?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-374151?style=flat-square&logo=express&logoColor=white)
-
-**Data and tools**
-
-![SQLite](https://img.shields.io/badge/SQLite-20688A?style=flat-square&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/Git-AB392B?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-B53F13?style=flat-square&logo=postman&logoColor=white)
