@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-labelledby="title">
+  <title id="title">Vishnu Vardhan Reddy · Full-Stack Developer</title>
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#0e172c"/>
+      <stop offset=".58" stop-color="#211c4a"/>
+      <stop offset="1" stop-color="#352266"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#53e4d1"/>
+      <stop offset=".56" stop-color="#ac98ff"/>
+      <stop offset="1" stop-color="#ffc37b"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#cbbcff" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="252" rx="23"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#background)" d="M0 0h960v252H0z"/>
+    <path fill="url(#grid)" d="M648 0h312v252H648z"/>
+    <path d="M0 249h960" stroke="url(#accent)" stroke-width="6"/>
+    <path d="M52 52h64" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+    <g font-family="system-ui, Segoe UI, Arial, sans-serif">
+      <text x="52" y="127" fill="#faf8ff" font-size="51" font-weight="700" letter-spacing="-1.4">Vishnu Vardhan Reddy</text>
+      <text x="54" y="173" fill="#70efdd" font-size="28" font-weight="600">Full-Stack Developer</text>
+    </g>
+    <g fill="#1d1841" stroke-width="2.5" transform="translate(0 22)">
+      <path d="M702 131 796 183 905 122 811 71Z" stroke="#b49cff"/>
+      <path d="M702 108 796 160 905 99 811 48Z" stroke="#6de7d6"/>
+      <path d="M702 85 796 137 905 76 811 25Z" stroke="#ffc37b"/>
+      <path d="m783 64-17 10 17 10m43-20 17 10-17 10m-16-25-12 30" fill="none" stroke="#ffc37b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#b49cff"><circle cx="702" cy="131" r="4"/><circle cx="796" cy="183" r="4"/><circle cx="905" cy="122" r="4"/></g>
+      <g fill="#6de7d6"><circle cx="702" cy="108" r="4"/><circle cx="796" cy="160" r="4"/><circle cx="905" cy="99" r="4"/></g>
+    </g>
+  </g>
+</svg>
