@@ -1,6 +1,6 @@
 ![Vishnu Vardhan Reddy · Full-Stack Developer](profile-banner.svg)
 
-I’m a full-stack developer and Computer Science and Engineering student at Saveetha Engineering College. I build web apps with Python, Django, and JavaScript, from the user interface to the backend and database.
+A Web developer and Computer Science and Engineering student at Saveetha Engineering College. I build web apps with Python, Django, and JavaScript, from the user interface to the backend and database.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kurapativishnu) [![LeetCode](https://img.shields.io/badge/LeetCode-9A5800?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/kurapativishnu/)
 
