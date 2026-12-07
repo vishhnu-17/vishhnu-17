@@ -36,8 +36,8 @@ Generates clash-free timetables with a genetic algorithm. The Django backend pro
 
 **Python · Django · JavaScript · Chrome Extension**
 
-### [SplitSmart](https://github.com/vishhnu-17/SplitSmart) · Group expense splitter
+### [SplitSmart](https://github.com/vishhnu-17/Split-Smart) · Group expense splitter
 
-Helps groups split expenses equally among selected participants, see who owes whom, and mark balances as settled. The app includes account authentication and a dashboard for balances across groups.
+A web app for sharing expenses with friends or roommates. Users can create groups, split expenses equally among selected members, and see who owes whom. The dashboard shows balances across groups, and users can mark debts as settled. MongoDB stores accounts, groups, expenses, and login sessions.
 
-**Python · Django · SQLite · JavaScript · Bootstrap**
+**JavaScript · Node.js · Express · MongoDB · Bootstrap**
